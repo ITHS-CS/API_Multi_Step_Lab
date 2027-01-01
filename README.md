@@ -137,7 +137,7 @@ This makes the application easier to understand, maintain and extend.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ITHS-CS/API_Multi_Step_Lab.git
 ```
 
 Navigate to the project directory:
